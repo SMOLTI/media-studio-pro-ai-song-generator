@@ -12,7 +12,8 @@
 
 > English version is [below](#english).
 
----
+---<img width="900" height="675" alt="Снимок экрана 2026-11-27 232400" src="https://github.com/user-attachments/assets/bbf3104e-9ac6-452f-a78f-5e0f7781a213" />
+
 
 ## Содержание
 
