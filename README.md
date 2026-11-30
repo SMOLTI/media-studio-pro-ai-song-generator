@@ -1,5 +1,5 @@
-<img width="900" height="675" alt="Снимок экрана 2026-11-27 232341" src="https://github.com/user-attachments/assets/816102fe-ace5-4d88-b7e5-a2cf83a5ca32" />
 # MEDIA STUDIO PRO AI — создание песен нейросетью, отделение вокала, аудио- и фоторедактор
+<img width="900" height="675" alt="Снимок экрана 2026-11-27 232341" src="https://github.com/user-attachments/assets/816102fe-ace5-4d88-b7e5-a2cf83a5ca32" />
 
 **MEDIA STUDIO PRO AI** — бесплатная программа для Windows, которая умеет:
 
